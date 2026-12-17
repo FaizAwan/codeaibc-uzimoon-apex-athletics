@@ -1,0 +1,1445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c09'/%3E%3Cpath d='M32 8 L54 52 L42 52 L32 30 L22 52 L10 52 Z' fill='%23b8e62e'/%3E%3Crect x='23' y='41' width='18' height='5' fill='%230a0c09'/%3E%3C/svg%3E">
+<title>APEX Athletics — Train Hard. Stay Strong.</title>
+<meta name="description" content="APEX Athletics, Commander City, Karachi — strength training aur fitness coaching by Uzair Ahmed. Mon–Sat shaam 6 PM – 12 AM, Sunday closed. Packages Rs 2,000/month se shuru, Bank Alfalah se online fee payment bhi available hai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0c09; --bg2:#10130e; --panel:#151912; --panel2:#1b2016;
+  --line:#2a3122; --text:#f3f6ee; --muted:#a9b39e; --lime:#b8e62e; --lime2:#8fce12;
+  --lime-dark:#1c2a05; --red:#ff6b5e; --amber:#ffc24b; --green:#4ade80; --blue:#5ec8ff;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Archivo,system-ui,sans-serif;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Archivo,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.02;margin:0}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:84px 0;scroll-margin-top:76px}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-head .kicker{color:var(--lime);font-weight:800;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase}
+.sec-head h2{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;margin-top:6px}
+.sec-head p{color:var(--muted);margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;
+  border:1px solid transparent;font-weight:800;text-decoration:none;font-size:.95rem;transition:.18s;background:transparent}
+.btn-lime{background:var(--lime);color:#141a05}
+.btn-lime:hover{background:#cdf45a;transform:translateY(-1px)}
+.btn-ghost{border-color:#4a5540;color:var(--text);background:rgba(10,12,9,.45)}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+.btn-small{min-height:40px;padding:8px 16px;font-size:.86rem}
+.btn-danger{border-color:#5a2d28;color:var(--red)}
+.btn-danger:hover{background:#2a1512}
+.btn-danger.armed{background:var(--red);color:#200a08;border-color:var(--red)}
+
+/* ---------- Nav ---------- */
+nav{position:sticky;top:0;z-index:60;background:rgba(10,12,9,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:inline-flex;align-items:center;gap:11px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.7rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--lime)}
+.logo-mark{width:44px;height:44px;flex:none;border-radius:11px;background:#10130e;border:1px solid #44512f;display:grid;place-items:center}
+.logo-mark svg{width:30px;height:30px}
+.logo-text{display:block;line-height:1.05;padding-top:2px}
+.logo small{display:block;font-family:Archivo,sans-serif;font-size:.58rem;letter-spacing:.34em;color:var(--muted);font-weight:700;margin-top:3px;line-height:1.2}
+.nav-links{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.88rem;color:#d8dfcd;padding:10px 8px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap}
+.nav-links a:hover{color:var(--lime)}
+#adminBtn{margin-left:8px}
+.burger{display:none;margin-left:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:1.25rem;line-height:1}
+@media(max-width:1100px){
+  .burger{display:block}
+  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#0d100b;border-bottom:1px solid var(--line);padding:12px 20px 20px;gap:2px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 10px}
+  #adminBtn{margin:10px 0 0}
+}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:0;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero-bg::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(8,10,7,.94) 0%,rgba(8,10,7,.78) 46%,rgba(8,10,7,.28) 100%),
+             linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.hero-in{position:relative;padding:110px 0 0}
+.hero .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #44512f;background:rgba(20,26,12,.7);
+  color:#d9f2a6;border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:700}
+.hero .tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);display:inline-block}
+.hero h1{font-size:clamp(3.4rem,9vw,6.8rem);font-weight:800;margin:20px 0 0;max-width:9.5ch}
+.hero h1 .lime{color:var(--lime)}
+.hero p.lead{color:#cfd8c2;font-size:1.12rem;max-width:52ch;margin:20px 0 30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;margin:64px 0 0;max-width:760px}
+.stat{background:rgba(16,19,14,.92);padding:22px 24px}
+.stat b{font-family:"Barlow Condensed",sans-serif;font-size:2.5rem;font-weight:800;color:var(--lime);display:block;line-height:1}
+.stat>span{color:var(--muted);font-size:.88rem;font-weight:600}
+.hero-pad{height:72px}
+@media(max-width:640px){.hero-in{padding-top:64px}.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:16px 12px}.stat b{font-size:1.8rem}.stat>span{font-size:.76rem}}
+
+/* ---------- Cards / grids ---------- */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr;max-width:520px}}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card .icon{width:52px;height:52px;border-radius:14px;background:var(--lime-dark);display:grid;place-items:center;margin-bottom:16px}
+.card .icon svg{width:26px;height:26px;stroke:var(--lime);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.45rem;font-weight:700}
+.card p{color:var(--muted);margin:8px 0 0;font-size:.95rem}
+
+/* Packages */
+.plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:32px 28px;position:relative;display:flex;flex-direction:column}
+.plan.popular{border-color:var(--lime);background:linear-gradient(180deg,#1d2611,#151912 55%)}
+.plan .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--lime);color:#141a05;
+  font-weight:800;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 16px;border-radius:999px;white-space:nowrap}
+.plan h3{font-size:1.6rem}
+.plan .price{font-family:"Barlow Condensed",sans-serif;font-size:3.2rem;font-weight:800;line-height:1;margin:14px 0 2px}
+.plan .price small{font-size:1.05rem;color:var(--muted);font-family:Archivo,sans-serif;font-weight:600}
+.plan .per{color:var(--muted);font-size:.88rem;margin-bottom:20px}
+.plan ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:11px;color:#dbe3cf;font-size:.95rem}
+.plan li{display:flex;gap:10px;align-items:flex-start}
+.plan li svg{width:18px;height:18px;flex:none;margin-top:3px;stroke:var(--lime);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.plan .btn{margin-top:auto;width:100%}
+
+/* Trainers */
+.trainer{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.trainer .ph{aspect-ratio:4/4.4;overflow:hidden}
+.trainer .ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;transition:transform .45s}
+.trainer:hover .ph img{transform:scale(1.05)}
+.trainer .body{padding:18px 20px 22px}
+.trainer h3{font-size:1.5rem}
+.trainer .spec{color:var(--lime);font-weight:700;font-size:.88rem;margin-top:2px}
+.trainer p{color:var(--muted);font-size:.9rem;margin:8px 0 0}
+.trainer-solo{display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden}
+.trainer-solo .ph{aspect-ratio:auto;min-height:420px;position:relative}
+.trainer-solo .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.trainer-solo .body{padding:38px 40px;display:flex;flex-direction:column;justify-content:center}
+.trainer-solo h3{font-size:clamp(2.2rem,4vw,3.2rem)}
+.trainer-solo .spec{font-size:1rem}
+.trainer-solo p{font-size:1rem;max-width:52ch}
+.trainer-points{list-style:none;margin:22px 0 28px;padding:0;display:grid;gap:11px;color:#dbe3cf}
+.trainer-points li{display:flex;gap:10px;align-items:flex-start}
+.trainer-points svg{width:18px;height:18px;flex:none;margin-top:3px;stroke:var(--lime);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.trainer-solo{grid-template-columns:1fr}.trainer-solo .ph{aspect-ratio:4/4.6;min-height:0}.trainer-solo .body{padding:28px 24px 32px}}
+
+/* Classes */
+.table-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:.96rem}
+th{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:1rem;color:var(--lime);background:var(--panel2)}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#191f13}
+.day-pill{display:inline-block;background:var(--lime-dark);color:#d9f2a6;font-weight:700;font-size:.8rem;padding:4px 11px;border-radius:999px}
+@media(max-width:680px){
+  .classes-table thead{display:none}
+  .classes-table tr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+  .classes-table td{border:0;padding:1px 0}
+  .classes-table td.c-time{grid-column:2;grid-row:1;color:var(--lime);font-weight:700}
+  .classes-table td.c-class{grid-column:1;font-weight:700;font-size:1.02rem}
+  .classes-table td.c-trainer{grid-column:1;color:var(--muted);font-size:.88rem}
+}
+
+/* Diet plan */
+.hero .tag.closed i{background:var(--red)}
+.diet-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.diet-tab{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-weight:800;min-height:48px;color:#d8dfcd}
+.diet-tab:hover{border-color:var(--lime);color:var(--lime)}
+.diet-tab.active{background:var(--lime);color:#141a05;border-color:var(--lime)}
+.diet-panel{display:none}
+.diet-panel.active{display:block}
+.diet-head{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;margin-bottom:8px}
+.diet-head h3{font-size:2rem}
+.diet-head p{color:var(--muted);margin:6px 0 0;max-width:56ch}
+.diet-stats{display:flex;gap:10px;flex-wrap:wrap}
+.diet-stats span{background:var(--lime-dark);color:#d9f2a6;border:1px solid #44512f;border-radius:999px;padding:8px 15px;font-weight:800;font-size:.88rem;white-space:nowrap}
+.meal-list{margin-top:14px}
+.meal-row{display:grid;grid-template-columns:150px 1fr auto;gap:16px;align-items:start;padding:16px 2px;border-bottom:1px solid var(--line)}
+.meal-row:last-child{border-bottom:0}
+.meal-time{color:var(--lime);font-weight:800;font-size:.9rem;padding-top:2px}
+.meal-row b{display:block}
+.meal-row .meal-desc{color:var(--muted);font-size:.93rem}
+.meal-kcal{font-family:"Barlow Condensed",sans-serif;font-size:1.25rem;font-weight:800;white-space:nowrap;padding-top:1px}
+.meal-kcal small{display:block;font-family:Archivo,sans-serif;font-size:.72rem;color:var(--muted);font-weight:700;text-align:right}
+.diet-note{color:var(--muted);font-size:.9rem;margin:18px 0 0;max-width:76ch}
+@media(max-width:640px){
+  .meal-row{grid-template-columns:1fr auto;gap:3px 14px}
+  .meal-time{grid-column:1/-1;padding:0}
+  .meal-kcal{grid-column:2;grid-row:2}
+}
+
+/* Workout plan */
+.workout-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:980px){.workout-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.workout-grid{grid-template-columns:1fr}}
+.workout-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.workout-card .day{color:var(--lime);font-weight:800;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase}
+.workout-card h3{font-size:1.65rem;margin-top:4px}
+.workout-card ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:0}
+.workout-card li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.93rem;color:#dbe3cf}
+.workout-card li:last-child{border-bottom:0}
+.workout-card li b{color:var(--text);font-weight:800;white-space:nowrap}
+.rest-strip{margin-top:18px;background:linear-gradient(90deg,#1d2611,var(--panel));border:1px solid #44512f;border-radius:var(--radius);
+  padding:22px 26px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.rest-strip h3{font-size:1.7rem}
+.rest-strip h3 span{color:var(--lime)}
+.rest-strip p{color:var(--muted);margin:4px 0 0;max-width:64ch}
+.workout-note{color:var(--muted);font-size:.92rem;margin:18px 0 0;max-width:80ch}
+
+/* Online payment */
+.pay-banner{margin-top:26px;background:var(--panel);border:1px solid #44512f;border-radius:var(--radius);padding:20px 24px;
+  display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.pay-banner b{font-size:1.05rem}
+.pay-banner p{color:var(--muted);margin:3px 0 0;font-size:.93rem}
+.pay-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+@media(max-width:860px){.pay-grid{grid-template-columns:1fr}}
+.bank-card{background:linear-gradient(150deg,#202a12,#12160d 58%);border:1px solid #55663a;border-radius:20px;padding:30px 28px}
+.bank-card .bank-name{font-family:"Barlow Condensed",sans-serif;font-size:2.1rem;font-weight:800;text-transform:uppercase;line-height:1}
+.bank-card .bank-name span{color:var(--lime)}
+.bank-label{color:var(--muted);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:24px}
+.bank-value{font-size:1.12rem;font-weight:800;margin-top:3px;overflow-wrap:anywhere}
+.account-number{font-family:"Barlow Condensed",sans-serif;font-size:clamp(1.9rem,5.4vw,2.7rem);font-weight:800;letter-spacing:.06em;
+  line-height:1.15;margin-top:2px;overflow-wrap:anywhere}
+.bank-card .btn{margin-top:24px}
+.pay-amounts{display:grid;gap:0;margin-bottom:6px}
+.pay-amount{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:13px 2px;border-bottom:1px solid var(--line)}
+.pay-amount:last-child{border-bottom:0}
+.pay-amount span{color:#dbe3cf;font-weight:600}
+.pay-amount b{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;font-weight:800;color:var(--lime);white-space:nowrap}
+.pay-steps{list-style:none;counter-reset:step;margin:18px 0 24px;padding:0;display:grid;gap:13px;color:#dbe3cf;font-size:.95rem}
+.pay-steps li{display:flex;gap:12px;align-items:flex-start}
+.pay-steps li::before{counter-increment:step;content:counter(step);flex:none;width:27px;height:27px;border-radius:50%;
+  background:var(--lime-dark);color:var(--lime);font-weight:800;display:grid;place-items:center;font-size:.86rem;margin-top:1px}
+.pay-card h3{font-size:1.6rem;margin-bottom:6px}
+.pay-card .btn{width:100%}
+.pay-note{color:var(--muted);font-size:.87rem;margin:13px 0 0}
+
+/* BMI */
+.bmi-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+@media(max-width:860px){.bmi-grid{grid-template-columns:1fr}}
+.field{margin-bottom:20px}
+.field label{display:flex;justify-content:space-between;font-weight:700;margin-bottom:8px;font-size:.95rem}
+.field label output{color:var(--lime)}
+input[type=range]{width:100%;accent-color:var(--lime);height:36px;margin:0}
+.num-row{display:flex;gap:12px}
+.num-row .field{flex:1}
+input[type=number],input[type=text],input[type=tel],input[type=date],input[type=month],select,textarea{
+  width:100%;background:#0e110b;border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--lime2);outline-offset:1px;border-color:transparent}
+.bmi-result{display:flex;flex-direction:column;justify-content:center;text-align:center}
+.bmi-num{font-family:"Barlow Condensed",sans-serif;font-size:5.2rem;font-weight:800;line-height:1}
+.bmi-cat{font-weight:800;font-size:1.1rem;margin-top:4px}
+.bmi-bar{position:relative;height:14px;border-radius:999px;margin:26px 4px 8px;
+  background:linear-gradient(90deg,#5ec8ff 0 17%,#4ade80 17% 42%,#ffc24b 42% 62%,#ff6b5e 62% 100%)}
+.bmi-marker{position:absolute;top:50%;width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid #141a05;
+  transform:translate(-50%,-50%);transition:left .25s;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.bmi-scale{display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:.76rem;font-weight:600}
+@media(max-width:420px){.bmi-scale{font-size:.68rem}}
+.bmi-tip{color:var(--muted);font-size:.92rem;margin:16px 0 0}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.gallery{grid-template-columns:1fr}}
+.g-item{border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/3;border:1px solid var(--line);padding:0;background:none;text-align:left}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.g-item:hover img,.g-item:focus-visible img{transform:scale(1.08)}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;font-weight:700;
+  background:linear-gradient(0deg,rgba(6,8,5,.88),transparent)}
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(5,6,4,.94);display:none;place-items:center;padding:22px}
+.lightbox.open{display:grid}
+.lightbox img{max-height:82vh;border-radius:14px}
+.lightbox .cap{color:#dbe3cf;text-align:center;margin-top:14px;font-weight:700}
+.lightbox button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+  background:var(--panel);font-size:1.3rem}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.info-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.info-row:last-child{border-bottom:0}
+.info-row .icon{width:44px;height:44px;flex:none;border-radius:12px;background:var(--lime-dark);display:grid;place-items:center}
+.info-row .icon svg{width:21px;height:21px;stroke:var(--lime);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.info-row b{display:block}
+.info-row span{color:var(--muted);font-size:.93rem}
+form .field label{display:block}
+.form-note{color:var(--muted);font-size:.86rem;margin-top:12px}
+footer{border-top:1px solid var(--line);padding:44px 0 54px;background:#080a07}
+.foot{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+.foot p{color:var(--muted);max-width:38ch;margin:10px 0 0;font-size:.92rem}
+.foot-links{display:flex;gap:6px;flex-wrap:wrap}
+.foot-links a{padding:10px;text-decoration:none;color:#d8dfcd;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+.foot-links a:hover{color:var(--lime)}
+.copyright{color:#939e86;font-size:.85rem;margin-top:30px}
+
+/* ---------- Admin ---------- */
+#adminView{display:none}
+.admin-head{padding:38px 0 0}
+.admin-head h2{font-size:clamp(2.2rem,5vw,3.2rem);font-weight:800}
+.admin-head p{color:var(--muted);margin:8px 0 0;max-width:62ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 24px}
+.tab{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:11px 20px;font-weight:700;min-height:44px}
+.tab.active{background:var(--lime);color:#141a05;border-color:var(--lime)}
+.tab-panel{display:none;padding-bottom:80px}
+.tab-panel.active{display:block}
+.overview{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
+@media(max-width:980px){.overview{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.overview{grid-template-columns:1fr 1fr}.ov{padding:18px}.ov b{font-size:1.7rem!important}}
+.ov{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.ov span{color:var(--muted);font-weight:700;font-size:.84rem;text-transform:uppercase;letter-spacing:.06em}
+.ov b{font-family:"Barlow Condensed",sans-serif;font-size:2.4rem;font-weight:800;display:block;line-height:1.1;margin-top:4px}
+.ov small{color:var(--muted)}
+.ov .lime{color:var(--lime)} .ov .amber{color:var(--amber)}
+.chart{display:flex;align-items:flex-end;gap:14px;height:210px;padding:24px 8px 0}
+@media(max-width:560px){.chart{gap:6px;padding:24px 0 0}.bar-val{font-size:.72rem}.panel{padding:20px 16px}}
+.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end;min-width:0}
+.bar{width:min(54px,80%);background:linear-gradient(180deg,var(--lime),#5d8a0c);border-radius:8px 8px 3px 3px;min-height:6px;transition:height .4s}
+.bar-col.current .bar{background:linear-gradient(180deg,#e2ff8a,var(--lime2))}
+.bar-val{font-size:.78rem;font-weight:700;color:#dbe3cf;white-space:nowrap}
+.bar-lab{font-size:.8rem;color:var(--muted);font-weight:600}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:18px}
+.panel h3{font-size:1.55rem;margin-bottom:16px}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.toolbar .search{flex:1;min-width:200px}
+.member-row{display:grid;grid-template-columns:1.5fr 1.1fr .9fr .9fr .9fr auto;gap:12px;align-items:center;
+  padding:15px 4px;border-bottom:1px solid var(--line)}
+.member-row.head{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--lime);font-size:.98rem;padding-top:2px}
+.member-row:last-child{border-bottom:0}
+.m-name{font-weight:700}
+.m-sub{color:var(--muted);font-size:.84rem}
+.status{display:inline-block;font-weight:800;font-size:.76rem;padding:4px 11px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+.status.active{background:#17301c;color:var(--green)}
+.status.expired{background:#361a16;color:var(--red)}
+.status.soon{background:#372b10;color:var(--amber)}
+.row-actions{display:flex;gap:8px}
+.icon-btn{min-width:44px;min-height:44px;padding:8px 13px;border-radius:11px;border:1px solid var(--line);background:#0e110b;font-weight:700;font-size:.86rem}
+.icon-btn:hover{border-color:var(--lime);color:var(--lime)}
+.icon-btn.danger:hover{border-color:var(--red);color:var(--red)}
+.icon-btn.danger.armed{background:var(--red);color:#200a08;border-color:var(--red)}
+@media(max-width:900px){
+  .member-row{grid-template-columns:1fr auto;gap:4px 12px;padding:16px 2px}
+  .member-row.head{display:none}
+  .member-row .m-main{grid-column:1}
+  .member-row .m-status{grid-column:2;grid-row:1;text-align:right}
+  .member-row .m-meta{grid-column:1;color:var(--muted);font-size:.88rem}
+  .member-row .row-actions{grid-column:1/-1;margin-top:8px}
+  .member-row .row-actions .icon-btn{flex:1}
+}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+@media(max-width:640px){.form-grid{grid-template-columns:1fr}}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.hidden{display:none!important}
+.list-row{display:flex;align-items:center;gap:14px;padding:14px 2px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.list-row:last-child{border-bottom:0}
+.list-row .grow{flex:1;min-width:160px}
+.amount{font-family:"Barlow Condensed",sans-serif;font-size:1.45rem;font-weight:800;color:var(--lime);white-space:nowrap}
+.amount.due{color:var(--amber)}
+.empty{color:var(--muted);padding:18px 2px}
+.toggle{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.toggle button{border:0;background:#0e110b;padding:11px 18px;font-weight:800;min-height:44px;color:var(--muted)}
+.toggle button.on-present{background:#17301c;color:var(--green)}
+.toggle button.on-absent{background:#361a16;color:var(--red)}
+.att-summary{font-weight:700;margin-bottom:6px}
+.att-summary b{color:var(--lime);font-size:1.15rem}
+pre.prompt{white-space:pre-wrap;word-break:break-word;background:#0b0e09;border:1px solid var(--line);border-radius:14px;
+  padding:20px;font-size:.88rem;line-height:1.65;color:#dbe3cf;max-height:520px;overflow:auto}
+.toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);
+  background:var(--lime);color:#141a05;font-weight:800;padding:14px 24px;border-radius:999px;z-index:120;transition:transform .3s;
+  box-shadow:0 12px 34px rgba(0,0,0,.5);max-width:calc(100vw - 32px);text-align:center;visibility:hidden;opacity:0}
+.toast.show{transform:translate(-50%,0);visibility:visible;opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#home" id="logoLink" aria-label="APEX Athletics home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 6 L56 54 L43 54 L32 29 L21 54 L8 54 Z" fill="#b8e62e"/><rect x="22" y="42" width="20" height="5" fill="#10130e"/></svg></span><span class="logo-text">APEX<span>&nbsp;Athletics</span><small>Train Hard · Stay Strong</small></span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#packages">Packages</a>
+      <a href="#trainers">Trainer</a>
+      <a href="#classes">Classes</a>
+      <a href="#diet">Diet Plan</a>
+      <a href="#workout">Workout</a>
+      <a href="#bmi">BMI</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#payment">Pay Online</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-lime btn-small" id="adminBtn" type="button">Admin</button>
+    </div>
+  </div>
+</nav>
+
+<div id="siteView">
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="hero-bg"><img src="assets/photo1.webp" alt="Rows of heavy dumbbells in a dark, moody gym"></div>
+    <div class="wrap hero-in">
+      <span class="tag" id="openTag"><i></i> <span id="openStatus">Mon–Sat, 6 PM – 12 AM · Sunday Closed</span></span>
+      <h1>Train Hard. <span class="lime">Stay Strong.</span></h1>
+      <p class="lead">APEX Athletics — Commander City, Karachi mein Monday se Saturday shaam 6 se raat 12 tak, Sunday band. Head coach Uzair Ahmed ki personal guidance, modern machines aur aisi community jo aap ko har din push kare.</p>
+      <div class="hero-cta">
+        <a class="btn btn-lime" href="#contact">Join Now</a>
+        <a class="btn btn-ghost" href="#packages">View Packages</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>Rs <span class="count" data-count="2000">2,000</span></b><span>Monthly Package</span></div>
+        <div class="stat"><b>6 PM–12 AM</b><span>Mon–Sat Open · Sunday Closed</span></div>
+        <div class="stat"><b><span class="count" data-count="1">1</span></b><span>Head Coach — Uzair Ahmed</span></div>
+      </div>
+      <div class="hero-pad"></div>
+    </div>
+  </header>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Choose Us</span>
+        <h2>Sirf gym nahi, pura system</h2>
+        <p>Equipment se le kar diet plan tak — aap ki progress ke liye har cheez ek hi jagah.</p>
+      </div>
+      <div class="grid4">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></svg></div>
+          <h3>Modern Equipment</h3>
+          <p>Imported strength machines, free weights aur cardio zone — har muscle group ke liye complete setup.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c1.2-3.4 4-5 7.5-5s6.3 1.6 7.5 5"/></svg></div>
+          <h3>Personal Coaching</h3>
+          <p>Head coach Uzair Ahmed khud har member ko guide karte hain — sahi form aur weekly progress check har package mein shamil.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 6c-4 0-7 2.8-7 6.5C5 17 8 21 12 21s7-4 7-8.5C19 8.8 16 6 12 6Z"/><path d="M12 6c.8-1.6 2.2-2.6 4-3"/></svg></div>
+          <h3>Diet Plans</h3>
+          <p>Goal ke hisaab se desi khanon par mabni asaan diet plan — weight loss ho ya muscle gain.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+          <h3>Evening Timings</h3>
+          <p>Shaam 6 se raat 12 tak khula, Monday se Saturday — office ya university ke baad araam se workout karein. Sunday band (rest day).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section id="packages" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Packages</span>
+        <h2>Apna plan chunein</h2>
+        <p>Koi hidden charges nahi. Har package mein trainer guidance aur diet plan shamil hai.</p>
+      </div>
+      <div class="grid3">
+        <div class="plan">
+          <h3>Monthly</h3>
+          <div class="price">Rs 2,000 <small>/ month</small></div>
+          <div class="per">Shuruaat ke liye best</div>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Full gym access (6 PM – 12 AM)</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Trainer guidance</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Basic diet plan</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Locker facility</li>
+          </ul>
+          <button class="btn btn-ghost choose-plan" data-plan="Monthly" type="button">Choose Plan</button>
+        </div>
+        <div class="plan popular">
+          <span class="badge">Most Popular</span>
+          <h3>3 Months</h3>
+          <div class="price">Rs 5,000 <small>/ 3 months</small></div>
+          <div class="per">Takreeban Rs 1,667 / month — Rs 1,000 ki bachat</div>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Full gym access (6 PM – 12 AM)</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Personal trainer guidance</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Custom diet plan</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>All group classes free</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Monthly body-composition check</li>
+          </ul>
+          <button class="btn btn-lime choose-plan" data-plan="3 Months" type="button">Choose Plan</button>
+        </div>
+        <div class="plan">
+          <h3>Yearly</h3>
+          <div class="price">Rs 18,000 <small>/ year</small></div>
+          <div class="per">Sirf Rs 1,500 / month — Rs 6,000 ki saalana bachat</div>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Full gym access (6 PM – 12 AM)</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Personal trainer guidance</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Custom diet plan</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>All group classes free</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>1 month freeze option</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Free guest pass (2 dost)</li>
+          </ul>
+          <button class="btn btn-ghost choose-plan" data-plan="Yearly" type="button">Choose Plan</button>
+        </div>
+      </div>
+      <div class="pay-banner">
+        <div>
+          <b>Fees online bhi de sakte hain</b>
+          <p>Bank Alfalah account mein transfer karein aur payment ka screenshot WhatsApp par bhej dein — membership confirm ho jayegi.</p>
+        </div>
+        <a class="btn btn-lime" href="#payment">Pay Online</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section id="trainers">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Your Coach</span>
+        <h2>Ek coach, poori tawajjo</h2>
+        <p>APEX Athletics mein aap ko bheed mein gum nahi hona parega — head coach khud aap ka program banata aur progress check karta hai.</p>
+      </div>
+      <div class="trainer trainer-solo">
+        <div class="ph">
+          <img src="assets/photo2.webp" alt="Uzair Ahmed, owner and head coach of APEX Athletics, in a black gym tank top inside the gym" width="1080" height="1432" loading="lazy">
+        </div>
+        <div class="body">
+          <h3>Uzair Ahmed</h3>
+          <div class="spec">Owner &amp; Head Coach</div>
+          <p>Strength training, muscle gain aur weight loss — Uzair Ahmed har member ke goal ke hisaab se workout aur diet plan banate hain, aur har session mein form aur technique par khud nazar rakhte hain.</p>
+          <ul class="trainer-points">
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Personal workout plan har member ke liye</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Diet guidance goal ke hisaab se</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Shaam 6 PM – 12 AM, Monday se Saturday · Sunday closed</li>
+          </ul>
+          <div><a class="btn btn-lime" href="#contact">Uzair ke saath training shuru karein</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASSES -->
+  <section id="classes" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Classes</span>
+        <h2>Haftay ka schedule</h2>
+        <p>Shaam 6 se raat 12 ke darmiyan classes head coach Uzair Ahmed lete hain. Group classes 3 Months aur Yearly members ke liye bilkul free hain. Sunday gym band hai — rest aur recovery ka din.</p>
+      </div>
+      <div class="table-card">
+        <table class="classes-table">
+          <thead><tr><th>Day</th><th>Time</th><th>Class</th><th>Trainer</th></tr></thead>
+          <tbody>
+            <tr><td><span class="day-pill">Monday</span></td><td class="c-time">6:00 – 7:00 PM</td><td class="c-class">Strength Training</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Monday</span></td><td class="c-time">8:00 – 9:00 PM</td><td class="c-class">HIIT Fat Burn</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Tuesday</span></td><td class="c-time">6:00 – 7:00 PM</td><td class="c-class">Full-Body Circuit</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Tuesday</span></td><td class="c-time">8:00 – 9:00 PM</td><td class="c-class">Core & Mobility</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Wednesday</span></td><td class="c-time">6:00 – 7:00 PM</td><td class="c-class">Powerlifting</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Wednesday</span></td><td class="c-time">8:00 – 9:00 PM</td><td class="c-class">HIIT Fat Burn</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Thursday</span></td><td class="c-time">6:00 – 7:00 PM</td><td class="c-class">Strength Training</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Thursday</span></td><td class="c-time">8:00 – 9:00 PM</td><td class="c-class">Core & Mobility</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Friday</span></td><td class="c-time">6:00 – 7:00 PM</td><td class="c-class">Full-Body Circuit</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Friday</span></td><td class="c-time">8:00 – 9:00 PM</td><td class="c-class">Strength Training</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Saturday</span></td><td class="c-time">7:00 – 8:00 PM</td><td class="c-class">Full-Body Circuit</td><td class="c-trainer">Uzair Ahmed</td></tr>
+            <tr><td><span class="day-pill">Saturday</span></td><td class="c-time">9:00 – 10:00 PM</td><td class="c-class">Open Training & Form Check</td><td class="c-trainer">Uzair Ahmed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIET PLAN -->
+  <section id="diet">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Diet Plan</span>
+        <h2>Desi khana, sahi plan</h2>
+        <p>Mehngay supplements ki zaroorat nahi — ghar ke khanon (roti, chawal, daal, chicken, anday, doodh) se hi result milta hai. Apna goal chunein:</p>
+      </div>
+      <div class="diet-tabs" role="tablist" aria-label="Diet plan goal">
+        <button class="diet-tab active" type="button" role="tab" aria-selected="true" data-diet="loss">Weight Loss</button>
+        <button class="diet-tab" type="button" role="tab" aria-selected="false" data-diet="gain">Muscle Gain</button>
+        <button class="diet-tab" type="button" role="tab" aria-selected="false" data-diet="maintain">Maintenance</button>
+      </div>
+
+      <div class="card diet-panel active" id="diet-loss" role="tabpanel">
+        <div class="diet-head">
+          <div>
+            <h3>Weight Loss Plan</h3>
+            <p>Protein zyada, calories control mein — bhook bhi nahi lagegi aur muscle bhi bachega. Cheeni wali chai, cold drink aur talay hue khane kam se kam rakhein.</p>
+          </div>
+          <div class="diet-stats"><span>~1,650 kcal / din</span><span>~115 g protein</span></div>
+        </div>
+        <div class="meal-list">
+          <div class="meal-row"><span class="meal-time">7:00 – 8:00 AM<br>Nashta</span><div><b>2 boiled anday + 1 slice brown bread</b><span class="meal-desc">Saath mein bina cheeni ki chai. Anda omelette banana ho to sirf 1 chamach tel.</span></div><span class="meal-kcal">~320 kcal<small>18 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">11:00 AM<br>Snack</span><div><b>1 seb ya amrood</b><span class="meal-desc">Ya 1 chhoti katori dahi (low-fat). Chips/biscuit ki jagah yehi rakhein.</span></div><span class="meal-kcal">~110 kcal<small>5 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">1:00 – 2:00 PM<br>Dopahar</span><div><b>1–2 roti + 150 g grilled chicken</b><span class="meal-desc">Chicken ki jagah 1.5 katori daal ya channay bhi chalenge. Salad aur raita lazmi, plate aadhi sabzi/salad se bharein.</span></div><span class="meal-kcal">~500 kcal<small>42 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">4:30 – 5:00 PM<br>Pre-Workout</span><div><b>1 kela</b><span class="meal-desc">Gym se 1 ghanta pehle. Saath bina cheeni chai ya black coffee chalegi.</span></div><span class="meal-kcal">~110 kcal<small>1 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">8:30 – 9:30 PM<br>Raat (post-workout)</span><div><b>1 roti ya 1 katori chawal + 150 g chicken/machhli</b><span class="meal-desc">Saath mein sabzi aur salad. Raat ko chawal ki miqdar control mein rakhein.</span></div><span class="meal-kcal">~500 kcal<small>42 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">10:30 PM<br>Sone se pehle</span><div><b>200 ml low-fat doodh ya 1 katori dahi</b><span class="meal-desc">Optional hai — bhook lage to ye lein, mithaas nahi.</span></div><span class="meal-kcal">~110 kcal<small>7 g protein</small></span></div>
+        </div>
+        <p class="diet-note">Din bhar 2.5–3 litre pani piyen. Har haftay wazan check karein — haftay mein 0.5 kg ke aas paas kam hona sahi speed hai, is se tez ho to khana thora barha dein.</p>
+      </div>
+
+      <div class="card diet-panel" id="diet-gain" role="tabpanel">
+        <div class="diet-head">
+          <div>
+            <h3>Muscle Gain Plan</h3>
+            <p>Muscle banane ke liye khana bhi training jitna zaroori hai. Rozana calories aur protein poora karein, aur har haftay wazan ahista ahista barhna chahiye.</p>
+          </div>
+          <div class="diet-stats"><span>~2,950 kcal / din</span><span>~170 g protein</span></div>
+        </div>
+        <div class="meal-list">
+          <div class="meal-row"><span class="meal-time">7:00 – 8:00 AM<br>Nashta</span><div><b>3 andon ka omelette + 2 toast/roti + 250 ml doodh</b><span class="meal-desc">Saath mein 1 kela. Nashta kabhi skip na karein.</span></div><span class="meal-kcal">~650 kcal<small>33 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">11:00 AM<br>Snack</span><div><b>Peanut butter sandwich + 250 ml doodh</b><span class="meal-desc">Ya mutthi bhar badam/mongphali aur 1 kela.</span></div><span class="meal-kcal">~400 kcal<small>16 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">1:00 – 2:00 PM<br>Dopahar</span><div><b>2 roti + 200 g chicken/beef + 1 katori daal</b><span class="meal-desc">Saath raita aur salad. Chawal khayen to 2 katori tak theek hai.</span></div><span class="meal-kcal">~750 kcal<small>52 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">4:30 – 5:00 PM<br>Pre-Workout</span><div><b>1 kela + 4–5 khajoor + 200 ml doodh</b><span class="meal-desc">Gym se 1 ghanta pehle — energy ke liye best combination.</span></div><span class="meal-kcal">~300 kcal<small>8 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">8:30 – 9:30 PM<br>Raat (post-workout)</span><div><b>2 roti ya 2 katori chawal + 200 g chicken/machhli</b><span class="meal-desc">Saath sabzi aur 1 katori dahi. Workout ke baad protein lazmi hai.</span></div><span class="meal-kcal">~700 kcal<small>52 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">10:30 PM<br>Sone se pehle</span><div><b>250 ml doodh</b><span class="meal-desc">Chahen to 1 chamach peanut butter mila lein.</span></div><span class="meal-kcal">~160 kcal<small>8 g protein</small></span></div>
+        </div>
+        <p class="diet-note">Agar 2 haftay mein wazan na barhe to rozana 1 extra roti ya 1 glass doodh barha dein. Neend 7–8 ghantay lazmi hai — muscle neend mein banta hai.</p>
+      </div>
+
+      <div class="card diet-panel" id="diet-maintain" role="tabpanel">
+        <div class="diet-head">
+          <div>
+            <h3>Maintenance Plan</h3>
+            <p>Wazan wahi rakhein, body fit aur strong banayein. Yeh plan un ke liye hai jo shape maintain karte hue strength barhana chahte hain.</p>
+          </div>
+          <div class="diet-stats"><span>~2,200 kcal / din</span><span>~125 g protein</span></div>
+        </div>
+        <div class="meal-list">
+          <div class="meal-row"><span class="meal-time">7:00 – 8:00 AM<br>Nashta</span><div><b>2 anday + 1–2 roti/toast + chai ya doodh</b><span class="meal-desc">Chai mein cheeni 1 chamach se zyada na ho.</span></div><span class="meal-kcal">~450 kcal<small>24 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">11:00 AM<br>Snack</span><div><b>1 phal + 1 katori dahi</b><span class="meal-desc">Seb, kela, amrood — jo season mein ho.</span></div><span class="meal-kcal">~210 kcal<small>9 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">1:00 – 2:00 PM<br>Dopahar</span><div><b>2 roti + 150 g chicken ya 1.5 katori daal/channay</b><span class="meal-desc">Saath salad aur raita.</span></div><span class="meal-kcal">~650 kcal<small>42 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">4:30 – 5:00 PM<br>Pre-Workout</span><div><b>1 kela ya 3–4 khajoor</b><span class="meal-desc">Gym se 1 ghanta pehle.</span></div><span class="meal-kcal">~120 kcal<small>1 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">8:30 – 9:30 PM<br>Raat (post-workout)</span><div><b>1–2 roti ya 1.5 katori chawal + 150 g chicken/machhli/daal</b><span class="meal-desc">Saath sabzi aur salad.</span></div><span class="meal-kcal">~650 kcal<small>42 g protein</small></span></div>
+          <div class="meal-row"><span class="meal-time">10:30 PM<br>Sone se pehle</span><div><b>200 ml doodh</b><span class="meal-desc">Optional — din ka protein poora karne ke liye acha hai.</span></div><span class="meal-kcal">~130 kcal<small>7 g protein</small></span></div>
+        </div>
+        <p class="diet-note">80/20 rule rakhein: 80% khana plan ke mutabiq, 20% mein kabhi kabhar pasandeeda cheez chalegi. Consistency hi asal secret hai.</p>
+      </div>
+
+      <p class="diet-note">Note: Yeh plans aam rehnumai (general guidance) ke liye hain — calories aur protein takreeban (approximate) hain aur har banday ke wazan, umar aur goal ke hisaab se badalte hain. Apna personal plan head coach Uzair Ahmed se gym mein banwayein. Agar diabetes, blood pressure ya koi aur medical masla hai to pehle doctor se mashwara karein.</p>
+    </div>
+  </section>
+
+  <!-- WORKOUT PLAN -->
+  <section id="workout" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Workout Plan</span>
+        <h2>Haftay ka workout split</h2>
+        <p>Monday se Saturday — har din alag muscle group, taake har hisay ko recovery ka poora waqt mile. Sunday rest day hai.</p>
+      </div>
+      <div class="workout-grid">
+        <div class="workout-card">
+          <span class="day">Monday</span>
+          <h3>Chest + Triceps</h3>
+          <ul>
+            <li><span>Barbell Bench Press</span><b>4 × 6–10</b></li>
+            <li><span>Incline Dumbbell Press</span><b>3 × 8–12</b></li>
+            <li><span>Cable Fly / Pec Deck</span><b>3 × 12–15</b></li>
+            <li><span>Dips (assisted agar zaroorat ho)</span><b>3 × 8–12</b></li>
+            <li><span>Rope Pushdown</span><b>3 × 10–15</b></li>
+            <li><span>Overhead Extension</span><b>2 × 10–12</b></li>
+          </ul>
+        </div>
+        <div class="workout-card">
+          <span class="day">Tuesday</span>
+          <h3>Back + Biceps</h3>
+          <ul>
+            <li><span>Lat Pulldown / Pull-Ups</span><b>4 × 6–12</b></li>
+            <li><span>Barbell / T-Bar Row</span><b>4 × 8–10</b></li>
+            <li><span>Seated Cable Row</span><b>3 × 10–12</b></li>
+            <li><span>Straight-Arm Pulldown</span><b>2 × 12–15</b></li>
+            <li><span>Barbell Curl</span><b>3 × 8–10</b></li>
+            <li><span>Hammer Curl</span><b>3 × 10–12</b></li>
+          </ul>
+        </div>
+        <div class="workout-card">
+          <span class="day">Wednesday</span>
+          <h3>Legs</h3>
+          <ul>
+            <li><span>Squat / Leg Press</span><b>4 × 6–10</b></li>
+            <li><span>Romanian Deadlift</span><b>3 × 8–10</b></li>
+            <li><span>Leg Extension</span><b>3 × 12–15</b></li>
+            <li><span>Leg Curl</span><b>3 × 10–15</b></li>
+            <li><span>Walking Lunges</span><b>2 × 10 har tang</b></li>
+            <li><span>Calf Raises</span><b>4 × 12–20</b></li>
+          </ul>
+        </div>
+        <div class="workout-card">
+          <span class="day">Thursday</span>
+          <h3>Shoulders + Core</h3>
+          <ul>
+            <li><span>Overhead Press</span><b>4 × 6–10</b></li>
+            <li><span>Lateral Raises</span><b>4 × 12–20</b></li>
+            <li><span>Rear Delt Fly</span><b>3 × 12–15</b></li>
+            <li><span>Shrugs</span><b>3 × 10–15</b></li>
+            <li><span>Cable Crunch</span><b>3 × 12–15</b></li>
+            <li><span>Plank</span><b>3 × 40–60 sec</b></li>
+          </ul>
+        </div>
+        <div class="workout-card">
+          <span class="day">Friday</span>
+          <h3>Arms</h3>
+          <ul>
+            <li><span>Close-Grip Bench Press</span><b>3 × 8–10</b></li>
+            <li><span>Incline Dumbbell Curl</span><b>3 × 10–12</b></li>
+            <li><span>Rope Pushdown</span><b>3 × 12–15</b></li>
+            <li><span>Preacher Curl</span><b>3 × 10–12</b></li>
+            <li><span>Overhead Extension</span><b>2 × 12</b></li>
+            <li><span>Hammer Curl</span><b>2 × 12</b></li>
+          </ul>
+        </div>
+        <div class="workout-card">
+          <span class="day">Saturday</span>
+          <h3>Full Body + Cardio</h3>
+          <ul>
+            <li><span>Goblet Squat / Leg Press</span><b>3 × 10</b></li>
+            <li><span>Chest Press Machine</span><b>3 × 10</b></li>
+            <li><span>Lat Pulldown</span><b>3 × 10</b></li>
+            <li><span>Romanian Deadlift (halka)</span><b>3 × 8</b></li>
+            <li><span>Lateral Raises</span><b>2 × 15</b></li>
+            <li><span>Incline Walk / Cycle</span><b>15–20 min</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rest-strip">
+        <div>
+          <h3>Sunday — <span>Rest Day · Gym Closed</span></h3>
+          <p>Muscle gym mein nahi, rest mein banta hai. Sunday ko araam karein, halki walk ya stretching kar sakte hain, protein aur neend poori rakhein — Monday ko phir full energy ke saath.</p>
+        </div>
+        <span class="day-pill">Mon–Sat · 6 PM – 12 AM</span>
+      </div>
+      <p class="workout-note">Har workout se pehle 5–10 minute warm-up karein. Sets ke darmiyan 60–120 second rest rakhein. Jab kisi exercise ke saaray reps asaan ho jayen to wazan thora sa barha dein (progressive overload) — yehi progress ka asal tareeqa hai. Form hamesha wazan se pehle: naye members pehle haftay head coach Uzair Ahmed ki nigrani mein halke wazan se shuru karein, aur kahin dard ho to foran ruk kar coach ko batayein.</p>
+    </div>
+  </section>
+
+  <!-- BMI -->
+  <section id="bmi">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BMI Calculator</span>
+        <h2>Apna BMI check karein</h2>
+        <p>Height aur weight daalein — result foran milega, saath mein mashwara bhi.</p>
+      </div>
+      <div class="bmi-grid">
+        <div class="card">
+          <div class="field">
+            <label for="bmiHeightRange">Height <output id="bmiHeightOut">170 cm</output></label>
+            <input type="range" id="bmiHeightRange" min="120" max="220" value="170">
+          </div>
+          <div class="field">
+            <label for="bmiWeightRange">Weight <output id="bmiWeightOut">70 kg</output></label>
+            <input type="range" id="bmiWeightRange" min="30" max="180" value="70">
+          </div>
+          <div class="num-row">
+            <div class="field"><label for="bmiHeight">Height (cm)</label>
+              <input type="number" id="bmiHeight" min="120" max="220" value="170"></div>
+            <div class="field"><label for="bmiWeight">Weight (kg)</label>
+              <input type="number" id="bmiWeight" min="30" max="180" value="70"></div>
+          </div>
+        </div>
+        <div class="card bmi-result" aria-live="polite">
+          <span style="color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.8rem">Aap ka BMI</span>
+          <div class="bmi-num" id="bmiNum">24.2</div>
+          <div class="bmi-cat" id="bmiCat">Normal</div>
+          <div class="bmi-bar"><div class="bmi-marker" id="bmiMarker"></div></div>
+          <div class="bmi-scale"><span>Underweight</span><span>Normal</span><span>Overweight</span><span>Obese</span></div>
+          <p class="bmi-tip" id="bmiTip"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Gallery</span>
+        <h2>Gym ke andar ki jhalak</h2>
+        <p>Kisi bhi photo par tap karein, bari nazar aayegi.</p>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <button class="g-item" type="button"><img src="assets/photo3.webp" alt="Dumbbell rack and bench in the weights area"><figcaption>Weights Area</figcaption></button>
+        <button class="g-item" type="button"><img src="assets/photo4.webp" alt="Member doing a barbell deadlift"><figcaption>Deadlift Zone</figcaption></button>
+        <button class="g-item" type="button"><img src="assets/photo5.webp" alt="Member training with battle ropes"><figcaption>Conditioning Zone</figcaption></button>
+        <button class="g-item" type="button"><img src="assets/photo6.webp" alt="Group mobility and stretching session on mats"><figcaption>Mobility & Stretching</figcaption></button>
+        <button class="g-item" type="button"><img src="assets/photo7.webp" alt="Row of heavy punching bags in the boxing corner"><figcaption>Boxing Corner</figcaption></button>
+        <button class="g-item" type="button"><img src="assets/photo8.webp" alt="Battle rope workout in a dark gym"><figcaption>HIIT Training</figcaption></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONLINE PAYMENT -->
+  <section id="payment">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Online Fee Payment</span>
+        <h2>Fees bank se bhejein</h2>
+        <p>Gym aane ki zaroorat nahi — Bank Alfalah account mein fees transfer karein aur screenshot WhatsApp par bhej dein. Membership confirm kar di jayegi.</p>
+      </div>
+      <div class="pay-grid">
+        <div class="bank-card">
+          <div class="bank-name">Bank <span>Alfalah</span></div>
+          <div class="bank-label">Account Title</div>
+          <div class="bank-value">APEX Athletics</div>
+          <div class="bank-label">Account Number</div>
+          <div class="account-number" id="accountNumber">58395002641348</div>
+          <button class="btn btn-lime" id="copyAccount" type="button">Copy Account Number</button>
+        </div>
+        <div class="card pay-card">
+          <h3>Kitni fees bhejni hai?</h3>
+          <div class="pay-amounts">
+            <div class="pay-amount"><span>Monthly Package</span><b>Rs 2,000</b></div>
+            <div class="pay-amount"><span>3 Months Package</span><b>Rs 5,000</b></div>
+            <div class="pay-amount"><span>Yearly Package</span><b>Rs 18,000</b></div>
+          </div>
+          <ol class="pay-steps">
+            <li>Upar diye gaye Bank Alfalah account mein apne package ki fees transfer karein.</li>
+            <li>Payment ka screenshot lein.</li>
+            <li>Screenshot WhatsApp par <b>0309-2089582</b> par bhejein — saath apna naam aur package likh dein.</li>
+          </ol>
+          <a class="btn btn-lime" target="_blank" rel="noopener" href="https://wa.me/923092089582?text=Assalam-o-Alaikum!%20Main%20APEX%20Athletics%20ki%20fees%20Bank%20Alfalah%20account%20mein%20bhej%20di%20hai.%20Payment%20ka%20screenshot%20bhej%20raha%2Frahi%20hoon%20%E2%80%94%20baraye%20meharbani%20meri%20membership%20confirm%20kar%20dein.">WhatsApp par Screenshot Bhejein</a>
+          <p class="pay-note">Transfer karne se pehle account title <b>APEX Athletics</b> lazmi check kar lein. Fees gym par aa kar cash bhi de sakte hain — Monday se Saturday, shaam 6 se raat 12 tak (Sunday closed).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact &amp; Join</span>
+        <h2>Aaj hi shuru karein</h2>
+        <p>Form bharein — WhatsApp par aap ki details ke saath message tayyar ho jayega, bas send dabana hai.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <div class="info-row">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></div>
+            <div><b>Address</b><span>Commander City, Karachi</span></div>
+          </div>
+          <div class="info-row">
+            <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+            <div><b>Timings</b><span>Monday – Saturday: 6:00 PM – 12:00 AM<br>Sunday: Closed</span></div>
+          </div>
+          <div class="info-row">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></div>
+            <div><b>Phone / WhatsApp</b><span id="gymPhoneText">0309-2089582</span></div>
+          </div>
+          <div class="info-row">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <div><b>Head Coach</b><span>Uzair Ahmed — Owner &amp; Head Coach</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <form id="joinForm">
+            <div class="field"><label for="joinName">Aap ka naam</label>
+              <input type="text" id="joinName" placeholder="e.g. Ali Hassan" autocomplete="name" required></div>
+            <div class="field"><label for="joinPhone">Mobile number</label>
+              <input type="tel" id="joinPhone" placeholder="03XX-XXXXXXX" autocomplete="tel" required></div>
+            <div class="field"><label for="joinPlan">Package</label>
+              <select id="joinPlan">
+                <option>Monthly — Rs 2,000</option>
+                <option selected>3 Months — Rs 5,000</option>
+                <option>Yearly — Rs 18,000</option>
+                <option>Free Trial Class</option>
+              </select></div>
+            <button class="btn btn-lime" type="submit" style="width:100%">WhatsApp par Join Karein</button>
+            <p class="form-note">Button dabane se WhatsApp khulega aur message pehle se likha hoga. Fees <a href="#payment" style="color:var(--lime);font-weight:700">Bank Alfalah se online</a> bhi de sakte hain, ya gym par aa kar cash.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="logo" href="#home" aria-label="APEX Athletics home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 6 L56 54 L43 54 L32 29 L21 54 L8 54 Z" fill="#b8e62e"/><rect x="22" y="42" width="20" height="5" fill="#10130e"/></svg></span><span class="logo-text">APEX<span>&nbsp;Athletics</span><small>Train Hard · Stay Strong</small></span></a>
+          <p>Train hard, stay strong. Commander City, Karachi mein strength aur fitness ka mukammal setup — head coach Uzair Ahmed ke saath.</p>
+        </div>
+        <div class="foot-links">
+          <a href="#packages">Packages</a><a href="#trainers">Trainer</a><a href="#classes">Classes</a>
+          <a href="#diet">Diet Plan</a><a href="#workout">Workout</a><a href="#bmi">BMI Calculator</a>
+          <a href="#gallery">Gallery</a><a href="#payment">Pay Online</a><a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> APEX Athletics · Mon–Sat 6 PM – 12 AM · Sunday Closed · Commander City, Karachi · 0309-2089582</div>
+    </div>
+  </footer>
+</div>
+
+<!-- ================= ADMIN ================= -->
+<div id="adminView">
+  <div class="wrap admin-head">
+    <span class="kicker" style="color:var(--lime);font-weight:800;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase">APEX Athletics · Admin Dashboard</span>
+    <h2>Gym Management</h2>
+    <p>Members, fees aur attendance — sab ek jagah. Yeh demo mode hai: jo changes karein ge woh foran numbers mein nazar aayenge, lekin page refresh karne par demo data wapas aa jayega.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="overview" type="button">Overview</button>
+      <button class="tab" data-tab="members" type="button">Members</button>
+      <button class="tab" data-tab="fees" type="button">Fees</button>
+      <button class="tab" data-tab="attendance" type="button">Attendance</button>
+      <button class="tab" data-tab="prompt" type="button">Build Prompt</button>
+      <button class="tab" id="backToSite" type="button">← Website</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- OVERVIEW -->
+    <div class="tab-panel active" id="tab-overview">
+      <div class="overview">
+        <div class="ov"><span>Total Members</span><b id="ovMembers">0</b><small id="ovActive">—</small></div>
+        <div class="ov"><span>Today's Attendance</span><b class="lime" id="ovAttendance">0</b><small id="ovAttendanceSub">—</small></div>
+        <div class="ov"><span>This Month's Collection</span><b class="lime" id="ovCollection">Rs 0</b><small id="ovMonthName">—</small></div>
+        <div class="ov"><span>Pending Fees</span><b class="amber" id="ovPending">Rs 0</b><small id="ovPendingSub">—</small></div>
+      </div>
+      <div class="panel">
+        <h3>Last 6 Months — Fee Collection</h3>
+        <div class="chart" id="chart"></div>
+      </div>
+      <div class="panel">
+        <h3>Expiring Soon / Expired</h3>
+        <div id="expiringList"></div>
+      </div>
+    </div>
+
+    <!-- MEMBERS -->
+    <div class="tab-panel" id="tab-members">
+      <div class="toolbar">
+        <input class="search" type="text" id="memberSearch" placeholder="Naam ya phone se search karein…">
+        <button class="btn btn-lime btn-small" id="toggleAddMember" type="button">+ Add Member</button>
+      </div>
+      <div class="panel hidden" id="memberFormPanel">
+        <h3 id="memberFormTitle">Add Member</h3>
+        <form id="memberForm">
+          <input type="hidden" id="mfId">
+          <div class="form-grid">
+            <div class="field"><label for="mfName">Naam</label><input type="text" id="mfName" required placeholder="e.g. Ali Hassan"></div>
+            <div class="field"><label for="mfPhone">Phone</label><input type="tel" id="mfPhone" required placeholder="03XX-XXXXXXX"></div>
+            <div class="field"><label for="mfPlan">Package</label>
+              <select id="mfPlan"><option>Monthly</option><option>3 Months</option><option>Yearly</option></select></div>
+            <div class="field"><label for="mfDue">Pending fees (Rs)</label><input type="number" id="mfDue" min="0" step="100" value="2000"></div>
+            <div class="field"><label for="mfJoin">Join date</label><input type="date" id="mfJoin" required></div>
+            <div class="field"><label for="mfExpiry">Expiry date</label><input type="date" id="mfExpiry" required></div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-lime btn-small" type="submit" id="mfSave">Save Member</button>
+            <button class="btn btn-ghost btn-small" type="button" id="mfCancel">Cancel</button>
+          </div>
+        </form>
+      </div>
+      <div class="panel">
+        <div class="member-row head"><span>Member</span><span>Package</span><span>Join Date</span><span>Expiry</span><span>Status</span><span>Actions</span></div>
+        <div id="membersList"></div>
+      </div>
+    </div>
+
+    <!-- FEES -->
+    <div class="tab-panel" id="tab-fees">
+      <div class="panel">
+        <h3>Record Payment</h3>
+        <form id="paymentForm">
+          <div class="form-grid">
+            <div class="field"><label for="pfMember">Member</label><select id="pfMember" required></select></div>
+            <div class="field"><label for="pfAmount">Amount (Rs)</label><input type="number" id="pfAmount" min="100" step="100" required></div>
+            <div class="field"><label for="pfMonth">Fees month</label><input type="month" id="pfMonth" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn-lime btn-small" type="submit">Save Payment</button></div>
+        </form>
+      </div>
+      <div class="panel">
+        <h3>Pending Fees</h3>
+        <div id="pendingList"></div>
+      </div>
+      <div class="panel">
+        <h3>Payment History</h3>
+        <div id="paymentsList"></div>
+      </div>
+    </div>
+
+    <!-- ATTENDANCE -->
+    <div class="tab-panel" id="tab-attendance">
+      <div class="panel">
+        <h3>Today's Attendance — <span id="attDate"></span></h3>
+        <p class="att-summary" id="attSummary"></p>
+        <div id="attendanceList"></div>
+      </div>
+    </div>
+
+    <!-- PROMPT -->
+    <div class="tab-panel" id="tab-prompt">
+      <div class="panel">
+        <h3>Website ka Build Prompt</h3>
+        <p style="color:var(--muted);margin-top:0">Yeh wohi prompt hai jis se yeh website bani hai. Copy karke kahin bhi dobara istemal kar sakte hain — gym ka naam, prices aur number badal kar.</p>
+        <div class="form-actions" style="margin-bottom:16px">
+          <button class="btn btn-lime btn-small" id="copyPrompt" type="button">Prompt Copy Karein</button>
+        </div>
+        <pre class="prompt" id="promptText"></pre>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo preview">
+  <button type="button" id="lightboxClose" aria-label="Close photo">✕</button>
+  <div><img id="lightboxImg" src="assets/photo9.webp" alt="Gym photo preview"><div class="cap" id="lightboxCap"></div></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   SETTINGS — gym ka naam / number badalna ho to sirf yahan badlein
+   ============================================================ */
+var GYM_NAME = "APEX Athletics";
+var GYM_WHATSAPP = "923092089582";
+var GYM_PHONE_DISPLAY = "0309-2089582";
+var PLANS = { "Monthly": {price:2000, months:1}, "3 Months": {price:5000, months:3}, "Yearly": {price:18000, months:12} };
+
+/* ---------- helpers ---------- */
+function $(id){ return document.getElementById(id); }
+function rs(n){ return "Rs " + Number(n||0).toLocaleString("en-PK"); }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function fmtDate(d){ return d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}); }
+function isoDate(d){ var p=function(n){return (n<10?"0":"")+n;}; return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate()); }
+function daysFromNow(n){ var d=new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()+n); return d; }
+function monthKey(d){ return d.getFullYear()+"-"+(d.getMonth()+1); }
+function monthLabel(d){ return d.toLocaleDateString("en-GB",{month:"short",year:"numeric"}); }
+var toastTimer;
+function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2600); }
+
+/* ---------- demo data (refresh par reset) ---------- */
+var nextId = 11;
+var members = [
+  {id:1,  name:"Ali Hassan",    phone:"0321-4567890", plan:"3 Months", join:daysFromNow(-52),  expiry:daysFromNow(38),  due:0},
+  {id:2,  name:"Fatima Noor",   phone:"0333-9876543", plan:"Monthly",  join:daysFromNow(-20),  expiry:daysFromNow(10),  due:0},
+  {id:3,  name:"Usman Tariq",   phone:"0300-1122334", plan:"Yearly",   join:daysFromNow(-140), expiry:daysFromNow(225), due:0},
+  {id:4,  name:"Ayesha Khan",   phone:"0345-6677889", plan:"Monthly",  join:daysFromNow(-35),  expiry:daysFromNow(-5),  due:2000},
+  {id:5,  name:"Bilal Ahmed",   phone:"0312-3344556", plan:"3 Months", join:daysFromNow(-80),  expiry:daysFromNow(10),  due:5000},
+  {id:6,  name:"Hira Shahid",   phone:"0322-7788990", plan:"Monthly",  join:daysFromNow(-12),  expiry:daysFromNow(18),  due:2000},
+  {id:7,  name:"Hamza Sheikh",  phone:"0301-2233445", plan:"Yearly",   join:daysFromNow(-300), expiry:daysFromNow(65),  due:0},
+  {id:8,  name:"Maryam Aslam",  phone:"0334-5566778", plan:"3 Months", join:daysFromNow(-95),  expiry:daysFromNow(-4),  due:5000},
+  {id:9,  name:"Shahzaib Raza", phone:"0346-9900112", plan:"Monthly",  join:daysFromNow(-27),  expiry:daysFromNow(3),   due:0},
+  {id:10, name:"Iqra Batool",   phone:"0315-4433221", plan:"Monthly",  join:daysFromNow(-6),   expiry:daysFromNow(24),  due:2000}
+];
+function seedPayments(){
+  var out=[], totals=[12000,14000,13000,16000,15000], names=["Ali Hassan","Fatima Noor","Usman Tariq","Bilal Ahmed","Hira Shahid","Hamza Sheikh","Shahzaib Raza"];
+  for(var m=5;m>=1;m--){
+    var d=new Date(); d.setDate(8); d.setMonth(d.getMonth()-m);
+    var left=totals[5-m], i=0;
+    while(left>0){ var amt=Math.min(left, i%3===0?5000:2000); if(left-amt>0 && left-amt<2000) amt=left;
+      out.push({member:names[(i+m)%names.length], amount:amt, date:new Date(d.getFullYear(),d.getMonth(),3+i*4)});
+      left-=amt; i++; }
+  }
+  var now=new Date();
+  var cap=function(day){ return new Date(now.getFullYear(),now.getMonth(),Math.min(day,now.getDate())); };
+  out.push({member:"Ali Hassan", amount:5000, date:cap(2)});
+  out.push({member:"Fatima Noor", amount:2000, date:cap(4)});
+  out.push({member:"Shahzaib Raza", amount:2000, date:cap(6)});
+  return out.sort(function(a,b){return b.date-a.date;});
+}
+var payments = seedPayments();
+var attendance = {1:true,2:true,3:false,4:false,5:true,6:true,7:false,8:false,9:true,10:false};
+
+function memberStatus(m){
+  var today=daysFromNow(0), diff=Math.round((m.expiry-today)/86400000);
+  if(diff<0) return {key:"expired", label:"Expired", days:diff};
+  if(diff<=7) return {key:"soon", label:"Expiring Soon", days:diff};
+  return {key:"active", label:"Active", days:diff};
+}
+function findMember(id){ for(var i=0;i<members.length;i++) if(members[i].id===id) return members[i]; return null; }
+
+/* ---------- public: counters ---------- */
+(function(){
+  var done=false;
+  function run(){ if(done) return; done=true;
+    document.querySelectorAll(".count").forEach(function(el){
+      var target=+el.dataset.count, start=null;
+      if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){ el.textContent=target.toLocaleString("en-PK"); return; }
+      function step(ts){ if(!start) start=ts; var p=Math.min((ts-start)/1400,1);
+        el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString("en-PK");
+        if(p<1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+  }
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ run(); io.disconnect(); } },{threshold:.3});
+    io.observe(document.querySelector(".stats"));
+  } else run();
+})();
+
+/* ---------- public: nav ---------- */
+$("burger").addEventListener("click", function(){
+  var open=$("navLinks").classList.toggle("open");
+  this.setAttribute("aria-expanded", open); this.textContent=open?"✕":"☰";
+});
+document.querySelectorAll("#navLinks a").forEach(function(a){
+  a.addEventListener("click", function(){ $("navLinks").classList.remove("open"); $("burger").textContent="☰"; });
+});
+
+/* ---------- public: choose plan -> join form ---------- */
+document.querySelectorAll(".choose-plan").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var plan=btn.dataset.plan, sel=$("joinPlan");
+    for(var i=0;i<sel.options.length;i++) if(sel.options[i].text.indexOf(plan)===0) sel.selectedIndex=i;
+    document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+    toast(plan+" package select ho gaya — bas naam aur number likhein");
+    setTimeout(function(){ $("joinName").focus({preventScroll:true}); },700);
+  });
+});
+$("joinForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name=$("joinName").value.trim(), phone=$("joinPhone").value.trim(), plan=$("joinPlan").value;
+  if(!name || phone.replace(/\D/g,"").length<10){ toast("Naam aur sahi mobile number likhein"); return; }
+  var msg="Assalam-o-Alaikum! Mera naam "+name+" hai. Main "+GYM_NAME+" join karna chahta/chahti hoon.\nPackage: "+plan+"\nMera number: "+phone;
+  window.open("https://wa.me/"+GYM_WHATSAPP+"?text="+encodeURIComponent(msg),"_blank");
+  toast("WhatsApp khul raha hai — message send kar dein");
+});
+
+/* ---------- public: diet plan tabs ---------- */
+document.querySelectorAll(".diet-tab").forEach(function(tab){
+  tab.addEventListener("click", function(){
+    document.querySelectorAll(".diet-tab").forEach(function(t){
+      t.classList.remove("active"); t.setAttribute("aria-selected","false");
+    });
+    document.querySelectorAll(".diet-panel").forEach(function(p){ p.classList.remove("active"); });
+    tab.classList.add("active"); tab.setAttribute("aria-selected","true");
+    $("diet-"+tab.dataset.diet).classList.add("active");
+  });
+});
+
+/* ---------- public: copy bank account number ---------- */
+$("copyAccount").addEventListener("click", function(){
+  var num=$("accountNumber").textContent.trim();
+  function done(){ toast("Account number copy ho gaya: "+num); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(num).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta=document.createElement("textarea"); ta.value=num;
+    ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta);
+    ta.select(); try{ document.execCommand("copy"); done(); }catch(e){ toast("Copy nahi hua — number select karke copy karein"); }
+    document.body.removeChild(ta);
+  }
+});
+
+/* ---------- public: BMI ---------- */
+function updateBMI(){
+  var h=parseFloat($("bmiHeight").value), w=parseFloat($("bmiWeight").value);
+  if(!h||!w||h<50||w<10) return;
+  $("bmiHeightOut").textContent=h+" cm"; $("bmiWeightOut").textContent=w+" kg";
+  $("bmiHeightRange").value=h; $("bmiWeightRange").value=w;
+  var bmi=w/Math.pow(h/100,2), cat,color,tip;
+  if(bmi<18.5){ cat="Underweight"; color="var(--blue)"; tip="Weight kam hai. Strength training ke saath calorie-rich diet plan aap ke liye best rahega — Monthly package se shuru karein."; }
+  else if(bmi<25){ cat="Normal"; color="var(--green)"; tip="Mashallah, weight bilkul theek hai! Muscle aur strength barhane ke liye 3 Months package perfect hai."; }
+  else if(bmi<30){ cat="Overweight"; color="var(--amber)"; tip="Thora sa extra weight hai — fikar nahi. HIIT classes aur diet plan se 3 mahine mein wazeh farq nazar aayega."; }
+  else { cat="Obese"; color="var(--red)"; tip="Sehat ke liye abhi action lena zaroori hai. Head coach Uzair Ahmed aap ke liye safe, step-by-step plan banayenge — free trial class se shuru karein."; }
+  $("bmiNum").textContent=bmi.toFixed(1); $("bmiNum").style.color=color;
+  $("bmiCat").textContent=cat; $("bmiCat").style.color=color;
+  $("bmiTip").textContent=tip;
+  var pct=Math.max(2,Math.min(98,(bmi-14)/(40-14)*100));
+  $("bmiMarker").style.left=pct+"%";
+}
+[["bmiHeightRange","bmiHeight"],["bmiWeightRange","bmiWeight"]].forEach(function(pair){
+  $(pair[0]).addEventListener("input", function(){ $(pair[1]).value=this.value; updateBMI(); });
+  $(pair[1]).addEventListener("input", updateBMI);
+});
+updateBMI();
+
+/* ---------- public: gallery lightbox ---------- */
+document.querySelectorAll(".g-item").forEach(function(item){
+  item.addEventListener("click", function(){
+    var img=item.querySelector("img");
+    $("lightboxImg").src=img.src; $("lightboxImg").alt=img.alt;
+    $("lightboxCap").textContent=item.querySelector("figcaption").textContent;
+    $("lightbox").classList.add("open");
+  });
+});
+function closeLightbox(){ $("lightbox").classList.remove("open"); }
+$("lightboxClose").addEventListener("click", closeLightbox);
+$("lightbox").addEventListener("click", function(e){ if(e.target===this) closeLightbox(); });
+document.addEventListener("keydown", function(e){ if(e.key==="Escape") closeLightbox(); });
+
+/* ---------- admin: view switching ---------- */
+function showAdmin(show){
+  $("siteView").style.display=show?"none":"";
+  $("adminView").style.display=show?"block":"none";
+  $("adminBtn").textContent=show?"Website":"Admin";
+  window.scrollTo({top:0});
+  if(show) renderAll();
+}
+$("adminBtn").addEventListener("click", function(){
+  showAdmin($("adminView").style.display!=="block");
+  $("navLinks").classList.remove("open"); $("burger").textContent="☰";
+});
+$("backToSite").addEventListener("click", function(){ showAdmin(false); });
+$("logoLink").addEventListener("click", function(){ if($("adminView").style.display==="block") showAdmin(false); });
+document.querySelectorAll(".tab[data-tab]").forEach(function(tab){
+  tab.addEventListener("click", function(){
+    document.querySelectorAll(".tab[data-tab]").forEach(function(t){t.classList.remove("active");});
+    document.querySelectorAll(".tab-panel").forEach(function(p){p.classList.remove("active");});
+    tab.classList.add("active");
+    $("tab-"+tab.dataset.tab).classList.add("active");
+  });
+});
+
+/* ---------- admin: render ---------- */
+function renderOverview(){
+  var active=members.filter(function(m){return memberStatus(m).key!=="expired";}).length;
+  var present=members.filter(function(m){return attendance[m.id];}).length;
+  var now=new Date(), thisMonth=payments.filter(function(p){return monthKey(p.date)===monthKey(now);})
+    .reduce(function(s,p){return s+p.amount;},0);
+  var pending=members.reduce(function(s,m){return s+(m.due||0);},0);
+  var pendingCount=members.filter(function(m){return m.due>0;}).length;
+  $("ovMembers").textContent=members.length;
+  $("ovActive").textContent=active+" active · "+(members.length-active)+" expired";
+  $("ovAttendance").textContent=present+" / "+members.length;
+  $("ovAttendanceSub").textContent="members aaj present hain";
+  $("ovCollection").textContent=rs(thisMonth);
+  $("ovMonthName").textContent=monthLabel(now)+" ki collection";
+  $("ovPending").textContent=rs(pending);
+  $("ovPendingSub").textContent=pendingCount+" members ki fees baaqi hai";
+
+  var months=[];
+  for(var i=5;i>=0;i--){ var d=new Date(now.getFullYear(),now.getMonth()-i,1);
+    var total=payments.filter(function(p){return monthKey(p.date)===monthKey(d);}).reduce(function(s,p){return s+p.amount;},0);
+    months.push({label:d.toLocaleDateString("en-GB",{month:"short"}), date:d, total:total, current:i===0}); }
+  var max=Math.max.apply(null,months.map(function(m){return m.total;}).concat([1]));
+  $("chart").innerHTML=months.map(function(m){
+    return '<div class="bar-col'+(m.current?" current":"")+'" title="'+monthLabel(m.date)+": "+rs(m.total)+'"><span class="bar-val">Rs '+(m.total/1000).toFixed(1).replace(/\.0$/,"")+'k</span>'+
+      '<div class="bar" style="height:'+Math.max(4,m.total/max*130)+'px"></div><span class="bar-lab">'+m.label+"</span></div>";
+  }).join("");
+
+  var soon=members.filter(function(m){return memberStatus(m).key!=="active";})
+    .sort(function(a,b){return a.expiry-b.expiry;});
+  $("expiringList").innerHTML=soon.length? soon.map(function(m){
+    var st=memberStatus(m);
+    return '<div class="list-row"><div class="grow"><b>'+esc(m.name)+'</b><div class="m-sub">'+esc(m.plan)+' · expiry '+fmtDate(m.expiry)+
+      (st.days<0?" ("+Math.abs(st.days)+" din pehle khatam)":" ("+st.days+" din baaqi)")+'</div></div>'+
+      '<span class="status '+st.key+'">'+st.label+"</span></div>";
+  }).join("") : '<div class="empty">Koi membership jald khatam nahi ho rahi. Sab theek hai!</div>';
+}
+
+function renderMembers(){
+  var q=$("memberSearch").value.trim().toLowerCase();
+  var list=members.filter(function(m){ return !q || m.name.toLowerCase().indexOf(q)>-1 || m.phone.indexOf(q)>-1; });
+  $("membersList").innerHTML=list.length? list.map(function(m){
+    var st=memberStatus(m);
+    return '<div class="member-row">'+
+      '<div class="m-main"><span class="m-name">'+esc(m.name)+'</span><div class="m-sub">'+esc(m.phone)+
+        (m.due>0?' · <span style="color:var(--amber);font-weight:700">'+rs(m.due)+" pending</span>":"")+"</div></div>"+
+      '<div class="m-meta">'+esc(m.plan)+"</div>"+
+      '<div class="m-meta">Join: '+fmtDate(m.join)+"</div>"+
+      '<div class="m-meta">Expiry: '+fmtDate(m.expiry)+"</div>"+
+      '<div class="m-status"><span class="status '+st.key+'">'+st.label+"</span></div>"+
+      '<div class="row-actions"><button class="icon-btn" type="button" data-edit="'+m.id+'">Edit</button>'+
+      '<button class="icon-btn danger" type="button" data-delete="'+m.id+'">Delete</button></div></div>';
+  }).join("") : '<div class="empty">Is search se koi member nahi mila.</div>';
+
+  document.querySelectorAll("[data-edit]").forEach(function(b){
+    b.addEventListener("click", function(){ openMemberForm(findMember(+b.dataset.edit)); });
+  });
+  document.querySelectorAll("[data-delete]").forEach(function(b){
+    b.addEventListener("click", function(){
+      if(!b.classList.contains("armed")){ b.classList.add("armed"); b.textContent="Pakka delete?";
+        setTimeout(function(){ b.classList.remove("armed"); b.textContent="Delete"; },3000); return; }
+      var m=findMember(+b.dataset.delete);
+      members=members.filter(function(x){return x.id!==m.id;});
+      delete attendance[m.id];
+      toast(m.name+" delete ho gaya");
+      renderAll();
+    });
+  });
+}
+
+function renderFees(){
+  var sel=$("pfMember"), prev=sel.value;
+  sel.innerHTML=members.map(function(m){
+    return '<option value="'+m.id+'">'+esc(m.name)+(m.due>0?" — "+rs(m.due)+" pending":"")+"</option>";
+  }).join("");
+  if(prev && findMember(+prev)) sel.value=prev;
+  syncPaymentAmount();
+
+  var pending=members.filter(function(m){return m.due>0;});
+  $("pendingList").innerHTML=pending.length? pending.map(function(m){
+    var digits=m.phone.replace(/\D/g,""); if(digits.indexOf("0")===0) digits="92"+digits.slice(1);
+    var msg="Assalam-o-Alaikum "+m.name+"! "+GYM_NAME+" ki taraf se yaad dehani: aap ki "+rs(m.due)+
+      " fees pending hai ("+m.plan+" package). Baraye meharbani jald jama karwa dein. Shukriya!";
+    return '<div class="list-row"><div class="grow"><b>'+esc(m.name)+'</b><div class="m-sub">'+esc(m.phone)+" · "+esc(m.plan)+
+      " · expiry "+fmtDate(m.expiry)+'</div></div><span class="amount due">'+rs(m.due)+'</span>'+
+      '<a class="btn btn-ghost btn-small" target="_blank" rel="noopener" href="https://wa.me/'+digits+"?text="+encodeURIComponent(msg)+'">WhatsApp Reminder</a></div>';
+  }).join("") : '<div class="empty">Kisi ki fees pending nahi hai. Zabardast!</div>';
+
+  $("paymentsList").innerHTML=payments.length? payments.slice(0,15).map(function(p){
+    return '<div class="list-row"><div class="grow"><b>'+esc(p.member)+'</b><div class="m-sub">'+fmtDate(p.date)+
+      " · "+monthLabel(p.date)+' ki fees</div></div><span class="amount">'+rs(p.amount)+"</span></div>";
+  }).join("") : '<div class="empty">Abhi koi payment record nahi hai.</div>';
+}
+
+function renderAttendance(){
+  $("attDate").textContent=fmtDate(new Date());
+  var present=members.filter(function(m){return attendance[m.id];}).length;
+  $("attSummary").innerHTML="Aaj <b>"+present+"</b> / "+members.length+" members present hain.";
+  $("attendanceList").innerHTML=members.length? members.map(function(m){
+    var on=!!attendance[m.id], st=memberStatus(m);
+    return '<div class="list-row"><div class="grow"><b>'+esc(m.name)+'</b><div class="m-sub">'+esc(m.plan)+
+      (st.key==="expired"?' · <span style="color:var(--red);font-weight:700">Membership expired</span>':"")+'</div></div>'+
+      '<div class="toggle"><button type="button" data-att="'+m.id+'" data-val="1" class="'+(on?"on-present":"")+'">Present</button>'+
+      '<button type="button" data-att="'+m.id+'" data-val="0" class="'+(!on?"on-absent":"")+'">Absent</button></div></div>';
+  }).join("") : '<div class="empty">Koi member nahi hai.</div>';
+  document.querySelectorAll("[data-att]").forEach(function(b){
+    b.addEventListener("click", function(){
+      attendance[+b.dataset.att]=b.dataset.val==="1";
+      renderAttendance(); renderOverview();
+    });
+  });
+}
+function renderAll(){ renderOverview(); renderMembers(); renderFees(); renderAttendance(); }
+
+/* ---------- admin: member form ---------- */
+function autoExpiry(){
+  var join=$("mfJoin").value; if(!join) return;
+  var d=new Date(join+"T00:00:00"), day=d.getDate();
+  d.setDate(1); d.setMonth(d.getMonth()+PLANS[$("mfPlan").value].months);
+  d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));
+  $("mfExpiry").value=isoDate(d);
+}
+function openMemberForm(m){
+  $("memberFormPanel").classList.remove("hidden");
+  $("memberFormTitle").textContent=m? "Edit Member — "+m.name : "Add Member";
+  $("mfSave").textContent=m? "Save Changes" : "Save Member";
+  $("mfId").value=m? m.id : "";
+  $("mfName").value=m? m.name : "";
+  $("mfPhone").value=m? m.phone : "";
+  $("mfPlan").value=m? m.plan : "Monthly";
+  $("mfDue").value=m? m.due : PLANS.Monthly.price;
+  $("mfJoin").value=isoDate(m? m.join : new Date());
+  $("mfExpiry").value=isoDate(m? m.expiry : daysFromNow(30));
+  if(!m) autoExpiry();
+  $("memberFormPanel").scrollIntoView({behavior:"smooth",block:"center"});
+  $("mfName").focus({preventScroll:true});
+}
+$("toggleAddMember").addEventListener("click", function(){
+  if($("memberFormPanel").classList.contains("hidden")) openMemberForm(null);
+  else $("memberFormPanel").classList.add("hidden");
+});
+$("mfCancel").addEventListener("click", function(){ $("memberFormPanel").classList.add("hidden"); });
+$("mfPlan").addEventListener("change", function(){
+  if(!$("mfId").value) $("mfDue").value=PLANS[this.value].price;
+  autoExpiry();
+});
+$("mfJoin").addEventListener("change", autoExpiry);
+$("memberSearch").addEventListener("input", renderMembers);
+$("memberForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var data={ name:$("mfName").value.trim(), phone:$("mfPhone").value.trim(), plan:$("mfPlan").value,
+    due:Math.max(0,+ $("mfDue").value||0),
+    join:new Date($("mfJoin").value+"T00:00:00"), expiry:new Date($("mfExpiry").value+"T00:00:00") };
+  if(!data.name || data.phone.replace(/\D/g,"").length<10){ toast("Naam aur sahi phone number likhein"); return; }
+  if(data.expiry<=data.join){ toast("Expiry date join date ke baad honi chahiye"); return; }
+  if($("mfId").value){
+    var m=findMember(+$("mfId").value); Object.assign(m,data);
+    toast(m.name+" ki details update ho gayin");
+  } else {
+    data.id=nextId++; members.unshift(data); attendance[data.id]=false;
+    toast(data.name+" member ban gaya — "+data.plan+" package");
+  }
+  $("memberFormPanel").classList.add("hidden");
+  renderAll();
+});
+
+/* ---------- admin: payments ---------- */
+var lastPfMember=null;
+function syncPaymentAmount(force){
+  var m=findMember(+$("pfMember").value);
+  if(m && (force || lastPfMember!==m.id)) $("pfAmount").value=m.due>0? m.due : PLANS[m.plan].price;
+  if(m) lastPfMember=m.id;
+}
+$("pfMember").addEventListener("change", function(){ syncPaymentAmount(true); });
+$("paymentForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var m=findMember(+$("pfMember").value), amount=+$("pfAmount").value, mv=$("pfMonth").value;
+  if(!m || !amount || amount<=0 || !mv){ toast("Member, amount aur month sahi likhein"); return; }
+  var parts=mv.split("-"), date=new Date(+parts[0],+parts[1]-1,Math.min(new Date().getDate(),28));
+  payments.unshift({member:m.name, amount:amount, date:date});
+  payments.sort(function(a,b){return b.date-a.date;});
+  m.due=Math.max(0,(m.due||0)-amount);
+  toast(m.name+" ki "+rs(amount)+" fees record ho gayi");
+  renderAll();
+});
+(function(){ var n=new Date(); $("pfMonth").value=n.getFullYear()+"-"+(n.getMonth()+1<10?"0":"")+(n.getMonth()+1); })();
+
+/* ---------- build prompt ---------- */
+var BUILD_PROMPT =
+"Ek premium gym management system website banao — dark theme (black/charcoal background, lime-green accent), bari bold uppercase headings, fully mobile responsive, sticky navigation (Home, Packages, Trainers, Classes, BMI Calculator, Gallery, Contact + Admin button).\n\n"+
+"GYM: APEX Athletics, Commander City, Karachi. Timings: Mon–Sat shaam 6 PM – 12 AM. WhatsApp: 0309-2089582. Owner/head coach: Uzair Ahmed (sirf ek trainer). Join form WhatsApp par message bheje.\n\n"+
+"PUBLIC WEBSITE:\n"+
+"1. Hero: gym ki photo, headline \"Train Hard. Stay Strong.\", Join Now + View Packages buttons, stats (Rs 2,000 Monthly Package, 6 PM–12 AM Mon–Sat, 1 Head Coach — Uzair Ahmed). Logo: lime-green bold \"A\" peak mark + APEX Athletics wordmark (nav, footer, favicon).\n"+
+"2. Why Choose Us: 4 feature cards (Modern Equipment, Personal Coaching, Diet Plans, Evening Timings).\n"+
+"3. Packages: Monthly Rs 2,000 / 3 Months Rs 5,000 (Most Popular, Rs 1,000 bachat) / Yearly Rs 18,000 (Rs 6,000 saalana bachat) — har ek ki feature list aur Choose Plan button jo join form mein wohi plan select kar de.\n"+
+"4. Trainer: sirf ek card — Uzair Ahmed, Owner & Head Coach, UA monogram placeholder (asal photo baad mein).\n"+
+"5. Classes: shaam 6 PM – 12 AM ke darmiyan haftay ka timetable (day, time, class, trainer Uzair Ahmed).\n"+
+"6. BMI Calculator: height (cm) + weight (kg) sliders/inputs, foran BMI, category aur color-coded bar.\n"+
+"7. Gallery: photo grid, hover zoom, click par bari photo.\n"+
+"8. Contact/Join form: naam, phone, package — submit par WhatsApp message tayyar ho. Address + timings bhi dikhao.\n"+
+"9. Footer.\n\n"+
+"ADMIN DASHBOARD (Admin button se, bina page reload, demo data jo refresh par reset ho):\n"+
+"- Overview cards: Total Members, Today's Attendance, This Month's Fee Collection (Rs), Pending Fees (Rs) + pichhle 6 mahino ki collection ka bar chart.\n"+
+"- Members: searchable table (naam, phone, package, join date, expiry, Active/Expired status), Add Member form, edit, delete.\n"+
+"- Fees: payment record karo (member, amount, month), payment history, pending fees list WhatsApp reminder buttons ke saath.\n"+
+"- Attendance: aaj ki list, Present/Absent toggle, present count.\n"+
+"- 10 demo members seed karo (Pakistani naam, prices Rs mein). Har add/edit/delete se dashboard numbers foran update hon.\n\n"+
+"KOI dead button nahi, koi lorem ipsum nahi, koi broken image nahi. Language: headings English, baqi text asaan Roman Urdu mix.";
+$("promptText").textContent=BUILD_PROMPT;
+$("copyPrompt").addEventListener("click", function(){
+  function done(){ toast("Prompt copy ho gaya!"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(BUILD_PROMPT).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta=document.createElement("textarea"); ta.value=BUILD_PROMPT;
+    ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta);
+    ta.select(); try{ document.execCommand("copy"); done(); }catch(e){ toast("Copy nahi hua — text select karke copy karein"); }
+    document.body.removeChild(ta);
+  }
+});
+
+/* ---------- init ---------- */
+(function(){
+  function updateOpenStatus(){
+    var n=new Date(), h=n.getHours(), el=$("openStatus"), tag=$("openTag");
+    /* Mon–Sat 6 PM – 12 AM open, Sunday poora din band */
+    if(n.getDay()===0){
+      el.textContent="Sunday band hai · Monday shaam 6 baje khulega";
+      tag.classList.add("closed");
+    } else if(h<18){
+      el.textContent="Aaj shaam 6 baje khulega · 6 PM – 12 AM";
+      tag.classList.add("closed");
+    } else {
+      el.textContent="Abhi khula hai · Aaj raat 12 baje tak";
+      tag.classList.remove("closed");
+    }
+  }
+  updateOpenStatus();
+  setInterval(updateOpenStatus, 60000);
+})();
+$("gymPhoneText").textContent=GYM_PHONE_DISPLAY;
+$("year").textContent=new Date().getFullYear();
+document.title=GYM_NAME+" — Train Hard. Stay Strong.";
+renderAll();
+</script>
+</body>
+</html>

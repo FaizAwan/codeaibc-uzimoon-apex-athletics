@@ -1,2 +1,5 @@
-# codeaibc-uzimoon-apex-athletics
-apex-athletics by Uzair
+# apex-athletics
+
+Built by **Uzair** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/uzimoon/apex-athletics/
